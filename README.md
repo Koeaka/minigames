@@ -9,6 +9,12 @@
 
 並選擇地圖版本後下載 (請選擇文件名為.mcworld的檔案)
 
+# 遊戲列表
+- 方塊派對
+- 飢餓遊戲
+- 拔槍對決
+- 仙人掌相撲
+
 
 
 # 如何遊玩?
@@ -16,4 +22,8 @@
 
 房主也可以在聊天框輸入 /settings 來打開遊玩設定
 
+
+---
+v1.0 實況影片
+[![實況影片](https://img.youtube.com/vi/C5xMm8bK_FM/maxresdefault.jpg)](https://www.youtube.com/watch?v=C5xMm8bK_FM)
 
